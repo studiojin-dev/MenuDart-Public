@@ -2,7 +2,7 @@
 
 English | [한국어](PRIVACY.ko.md)
 
-Effective date: November 13, 2026
+Effective date: November 24, 2026
 
 Studiojin ("we") makes MenuDart, a macOS menu bar app. This policy explains what MenuDart does with your information. In short: **MenuDart has no accounts, no analytics, no advertising, no tracking and no cookies.** It goes online only to check for updates, to check your license, before you buy to check for a running sale, and when you ask for a discount link to share with a friend.
 
@@ -22,12 +22,14 @@ MenuDart connects to the internet only for the purposes below. It does not send 
 | Purpose | Sent to | What is sent | When |
 |---|---|---|---|
 | Update check | GitHub (`raw.githubusercontent.com`, `github.com`) | A request for the update feed, with MenuDart's version in the request header. MenuDart does not send a system profile. | Once a day if automatic checks are on (you can turn them off in Settings → Updates), and when you choose Check for Updates. Downloading an update also comes from GitHub. |
-| License activation and check | Lemon Squeezy (`api.lemonsqueezy.com`) | Your license key, and your Mac's computer name when you activate (so you can tell your Macs apart). Later checks send the license key and the activation ID. | When you activate or deactivate a license, and about once a day after activation. |
+| License activation and check | Dodo Payments (`live.dodopayments.com`) | Your license key, and your Mac's computer name when you activate (so you can tell your Macs apart). Later checks send the license key and the activation ID. | When you activate or deactivate a license, and about once a day after activation. |
+| Moving a license from Lemon Squeezy | Dodo Payments; until March 31, 2027 also Lemon Squeezy (`api.lemonsqueezy.com`) | A license activated with Lemon Squeezy, our previous license provider, is activated again with Dodo Payments using the same license key and computer name. Until Lemon Squeezy shuts down, a key Dodo Payments doesn't recognize is activated with Lemon Squeezy instead, and a Lemon Squeezy activation is deactivated there. | At launch and about once an hour until the license has moved. |
 | Sale check | Studiojin (`studiojin.dev`) | A plain request for the current sale. No identifier or license information is sent. | Only before you activate a license, at most once every 36 hours. |
-| Friend discount link | Studiojin (`studiojin.dev`), which checks the license with Lemon Squeezy | Your license key and activation ID, so the license can be checked. We don't store the key; we keep only the order number with the links made for it, when they expire and whether they were used, to limit how many unused links an order holds at once and to cancel unused links if the order is refunded. | Only when you choose Get Link in Settings. |
+| Friend discount link | Studiojin (`studiojin.dev`), which checks the license with Dodo Payments (or Lemon Squeezy, for a license not yet moved) | Your license key and activation ID, so the license can be checked. We don't store the key; we keep only the order or license number with the links made for it, when they expire and whether they were used, to limit how many unused links an order holds at once and to cancel unused links if the order is refunded. | Only when you choose Get Link in Settings. |
 
 As with any internet connection, these services can see your IP address. Their own privacy policies apply to what they receive:
 [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) ·
+[Dodo Payments](https://dodopayments.com/privacy-policy) ·
 [Lemon Squeezy](https://www.lemonsqueezy.com/privacy) ·
 [Cloudflare](https://www.cloudflare.com/privacypolicy/) (hosts `studiojin.dev`).
 
@@ -41,7 +43,7 @@ If you contact us by email or GitHub Issues, we use what you send only to answer
 
 ## Retention and deletion
 
-Information on your Mac stays until you delete it. To remove it, delete MenuDart and, if you want, its settings (`~/Library/Preferences/dev.studiojin.MenuDart.plist`) and the `dev.studiojin.MenuDart.license` item in Keychain Access. Deactivate your license in Settings first if you want to free it for another Mac. Information held by Lemon Squeezy is kept as required for the license and by law; to ask about it or have it deleted, contact us at the address below.
+Information on your Mac stays until you delete it. To remove it, delete MenuDart and, if you want, its settings (`~/Library/Preferences/dev.studiojin.MenuDart.plist`) and the `dev.studiojin.MenuDart.license` item in Keychain Access. Deactivate your license in Settings first if you want to free it for another Mac. Information held by Dodo Payments or Lemon Squeezy is kept as required for the license and by law; to ask about it or have it deleted, contact us at the address below.
 
 ## Children
 

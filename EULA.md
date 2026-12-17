@@ -2,7 +2,7 @@
 
 [한국어](EULA.ko.md) · The Korean version prevails if the two versions differ.
 
-*Version 1.1 · Effective October 24, 2026 · Section 6 updated November 13, 2026*
+*Version 1.2 · Effective November 24, 2026*
 
 This End User License Agreement ("Agreement") is between you and Studiojin (스튜디오진) ("we", "us"), the developer of MenuDart (the "Software"). By installing, activating, or using the Software, you agree to this Agreement. If you do not agree, do not use the Software.
 
@@ -36,15 +36,15 @@ To use your license on a different Mac when you have reached the activation limi
 
 ## 6. Internet Use and Data
 
-- Activating, deactivating, and periodically re-validating a license (at most once a day) sends your license key and this Mac's computer name to our license provider, Lemon Squeezy. MenuDart keeps working offline once activated; failing to reach the license server never deactivates it.
+- Activating, deactivating, and periodically re-validating a license (at most once a day) sends your license key and this Mac's computer name to our license provider, Dodo Payments. A license activated with our previous provider, Lemon Squeezy, is moved to Dodo Payments automatically, which sends the same information to Dodo Payments. Until Lemon Squeezy shuts down on March 31, 2027, a key that Dodo Payments doesn't recognize is activated with Lemon Squeezy instead, and a Lemon Squeezy activation is deactivated there. MenuDart keeps working offline once activated; failing to reach the license server never deactivates it.
 - Checking for updates downloads the update feed from GitHub. You can turn off automatic checks in Settings.
 - MenuDart uses the Accessibility and Screen Recording permissions only to read and show app menus and menu bar items on your Mac. It does not upload this information.
 - The trial and license records are stored in your login keychain and MenuDart's preferences on your Mac.
-- Getting a friend discount link in Settings sends your license key and activation ID to Studiojin (studiojin.dev), which checks the license with Lemon Squeezy. This happens only when you ask for a link.
+- Getting a friend discount link in Settings sends your license key and activation ID to Studiojin (studiojin.dev), which checks the license with Dodo Payments (or with Lemon Squeezy, for a license not yet moved). This happens only when you ask for a link.
 
 ## 7. Purchases and Refunds
 
-(a) Purchases and payments are processed by Lemon Squeezy as merchant of record.
+(a) Purchases and payments are processed by our merchant of record, Dodo Payments. Purchases made before the move were processed by Lemon Squeezy.
 
 (b) Because a free trial is provided before purchase (Section 2), purchases are not refundable for change of mind once the license key has been issued (Article 17(2)(5) of the Korean Act on Consumer Protection in Electronic Commerce).
 
@@ -52,7 +52,7 @@ To use your license on a different Mac when you have reached the activation limi
 
 (d) Send refund requests to the email in Section 14. A refunded license key is deactivated.
 
-(e) This section does not limit any rights you have under Lemon Squeezy's buyer terms or applicable law.
+(e) This section does not limit any rights you have under the buyer terms of the merchant of record that processed your purchase, or under applicable law.
 
 ## 8. Copyright and Ownership
 

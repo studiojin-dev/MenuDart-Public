@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.0 — 2026-12-17
+
+- **License provider**: MenuDart licenses are now handled by Dodo Payments, because Lemon Squeezy shuts down on March 31, 2027. Your license and key stay the same: MenuDart moves your license over on its own the next time it's online, and it keeps working offline as before. There is nothing you need to do.
+- **License Agreement**: updated for the new payment provider. MenuDart shows it once after this update; you don't need to agree again.
+- **macOS 27.3**: the Menu Bar Icons popup shows the real icons of live activity items such as System & App Protection Override and Now Playing, instead of only their names. Items without an icon of their own get a default icon.
+- **macOS 27.3**: MenuDart names System & App Protection Override as the setting that holds its permission, including in the ⌘Tab switcher hint.
+- **⌘Tab switcher**: when another app keeps macOS Secure Input on (often a password manager's lock screen), ⌘Tab opens the macOS switcher instead of MenuDart's. Settings now says so under the ⌘Tab switcher option, and how to find the app.
+
+## 1.4.0 — 2026-12-17 (한국어)
+
+- **결제 대행사 변경**: Lemon Squeezy가 2027년 3월 31일에 서비스를 종료해 MenuDart 라이선스를 Dodo Payments에서 처리합니다. 라이선스와 키는 그대로이고, MenuDart가 인터넷에 연결되면 라이선스를 자동으로 옮깁니다. 오프라인에서도 예전처럼 동작하며, 따로 하실 일은 없습니다.
+- **사용권 계약**: 새 결제 대행사에 맞춰 바뀌었습니다. 업데이트 후 한 번 보여 드리며, 다시 동의하실 필요는 없습니다.
+- **macOS 27.3**: 메뉴 막대 아이콘 팝업이 "시스템 및 앱 보호 기능 오버라이드", "지금 재생 중" 같은 라이브 활동 항목을 이름만이 아니라 실제 아이콘으로 보여 줍니다. 자체 아이콘이 없는 항목에는 기본 아이콘을 표시합니다.
+- **macOS 27.3**: MenuDart의 권한이 들어 있는 설정을 "시스템 및 앱 보호 기능 오버라이드"로 안내합니다(⌘Tab 전환기 안내 포함).
+- **⌘Tab 전환기**: 다른 앱이 macOS 보안 입력(Secure Input)을 켜 두면(암호 관리자의 잠금 화면이 흔한 원인) ⌘Tab에 MenuDart 대신 macOS 기본 전환기가 뜹니다. 이제 설정의 ⌘Tab 전환기 옵션 아래에 이 상황과 원인 앱을 찾는 방법을 안내합니다.
+
+---
+
 ## 1.3.5 — 2026-11-17
 
 - **Memory use**: MenuDart no longer uses more and more memory while the Settings window is left open.

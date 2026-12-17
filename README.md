@@ -240,6 +240,14 @@ No. MenuDart doesn't rearrange your menu bar. It shows what's there in a popup. 
 
 Yes. With an activated license, open Settings › License and click **Get Link**. Each link gives one friend $2 off MenuDart, works once and lasts 30 days. You can hold up to 3 unused links at a time; when a friend uses one or one expires, you can get another. Links from a refunded order stop working.
 
+### Where do I buy MenuDart now? Is my license still valid?
+
+MenuDart's checkout is moving from Lemon Squeezy to Dodo Payments. Licenses you already bought through Lemon Squeezy keep working; you don't need to do anything. A license key bought through Dodo Payments needs the latest version of MenuDart, so update first if activation fails.
+
+### How do I ask for a refund?
+
+Email support@studiojin.dev from the address you used at checkout, and include your order or receipt number (from the receipt email) and the reason. Purchases made through Dodo Payments can't be refunded from the checkout page or the receipt; we handle each request by email. Refunds follow Section 7 of the [End User License Agreement](EULA.md), and a refunded license key is deactivated.
+
 ## Support
 
 Found a bug or have a question? Please open an issue on [GitHub Issues](https://github.com/studiojin-dev/MenuDart-Public/issues). It helps to include your macOS version and your MenuDart version.

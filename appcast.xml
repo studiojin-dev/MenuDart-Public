@@ -6,6 +6,24 @@
     <description>MenuDart updates</description>
     <language>en</language>
     <item>
+      <title>MenuDart 1.4.0</title>
+      <pubDate>Thu, 17 Dec 2026 11:52:22 +0900</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h2>MenuDart 1.4.0</h2>
+        <ul>
+          <li>MenuDart licenses are now handled by Dodo Payments, because Lemon Squeezy shuts down on March 31, 2027. Your license and key stay the same: MenuDart moves your license over on its own the next time it's online, and it keeps working offline as before. There is nothing you need to do.</li>
+          <li>The License Agreement has been updated for the new payment provider. MenuDart shows it once after this update; you don't need to agree again.</li>
+          <li>On macOS 27.3, the Menu Bar Icons popup shows the real icons of live activity items such as System &amp; App Protection Override and Now Playing, instead of only their names. Items without an icon of their own get a default icon.</li>
+          <li>On macOS 27.3 and later, MenuDart names System &amp; App Protection Override as the setting that holds its permission, including in the ⌘Tab switcher hint.</li>
+          <li>When another app keeps macOS Secure Input on (often a password manager's lock screen), ⌘Tab opens the macOS switcher instead of MenuDart's. Settings now says so under the ⌘Tab switcher option, and how to find the app.</li>
+        </ul>
+      ]]></description>
+      <enclosure url="https://github.com/studiojin-dev/MenuDart-Public/releases/download/v1.4.0/MenuDart-1.4.0.dmg" sparkle:edSignature="RV4FdHgwl1o6nHftPyu85zMNfv2iZe2g4HM3OWLWdeiQtA/30+FtzTR/CU4KrPjCVhIVjofQb3CjvLXAPLKfCA==" length="4876384" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>MenuDart 1.4.0-beta.4</title>
       <pubDate>Wed, 16 Dec 2026 17:40:00 +0900</pubDate>
       <sparkle:channel>beta</sparkle:channel>
